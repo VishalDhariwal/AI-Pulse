@@ -20,6 +20,7 @@ class Settings(BaseSettings):
     APP_VERSION: str = "1.0.0"
     ENVIRONMENT: Literal["development", "testing", "production"] = "development"
     LOG_LEVEL: Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"] = "INFO"
+    DATABASE_URL: str = "postgresql://postgres:postgres@localhost:5432/ai_pulse"
 
 
 settings = Settings()
