@@ -1,0 +1,33 @@
+.
+├── CLAUDE.md
+├── docs
+│   ├── 00_Project_Vision.md
+│   ├── 01_Product_Requirements.md
+│   ├── 02_User_Personas.md
+│   ├── 03_User_Journey.md
+│   ├── 04_Feature_Specification.md
+│   ├── 05_System_Architecture.md
+│   ├── 06_Database_Design.md
+│   ├── 07_Backend_Architecture.md
+│   ├── 08_Data_Collection.md
+│   ├── 09_AI_Pipeline.md
+│   ├── 10_API_Specification.md
+│   ├── 11_Frontend_Architecture.md
+│   ├── 12_UI_UX_Guidelines.md
+│   ├── 13_Search_System.md
+│   ├── 14_Background_Jobs.md
+│   ├── 15_Authentication.md
+│   ├── 16_Deployment.md
+│   ├── 17_Testing.md
+│   ├── 18_Coding_Standards.md
+│   ├── 20_ARCHITECTURE_DECISIONS.md
+│   ├── 21_PROMPT_LIBRARY.md
+│   ├── 22_DATA_MODEL_REFERENCE.md
+│   ├── 23_SOURCE_CATALOG.md
+│   ├── 24_SECURITY_GUIDELINES.md
+│   ├── 25_OBSERVABILITY.md
+│   ├── 26_PERFORMANCE_GUIDELINES.md
+│   └── 27_CONTRIBUTING.md
+└── st.txt
+
+2 directories, 29 files
