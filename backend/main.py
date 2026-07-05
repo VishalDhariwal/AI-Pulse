@@ -15,10 +15,22 @@ logging.basicConfig(
 )
 logger = logging.getLogger("ai_pulse")
 
+from contextlib import asynccontextmanager
+from backend.scheduler import start_scheduler, stop_scheduler
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    # Startup: Initialize and start the APScheduler
+    start_scheduler()
+    yield
+    # Shutdown: Stop the APScheduler gracefully
+    stop_scheduler()
+
 app = FastAPI(
     title=settings.APP_NAME,
     version=settings.APP_VERSION,
-    description="Production-grade AI Intelligence Platform for learners."
+    description="Production-grade AI Intelligence Platform for learners.",
+    lifespan=lifespan
 )
 
 
