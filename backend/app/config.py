@@ -2,7 +2,7 @@
 Configuration management for AI Pulse backend using Pydantic Settings.
 """
 
-from typing import Literal
+from typing import Literal, Optional
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -21,6 +21,7 @@ class Settings(BaseSettings):
     ENVIRONMENT: Literal["development", "testing", "production"] = "development"
     LOG_LEVEL: Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"] = "INFO"
     DATABASE_URL: str = "postgresql://postgres:postgres@localhost:5432/ai_pulse"
+    GITHUB_TOKEN: Optional[str] = None
 
 
 settings = Settings()
